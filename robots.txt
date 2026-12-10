@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /access/
+Disallow: /private-assets/
+Sitemap: https://zx86496790.github.io/sitemap.xml
